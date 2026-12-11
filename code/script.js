@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     googleMapsEmbedUrl: 'https://www.google.com/maps?q=Santa+Terezinha,+Piracicaba+-+SP&output=embed',
 
     // Link oficial do Instagram da Natuice Santa Terezinha
-    instagramUrl: 'https://www.instagram.com/'
+    instagramUrl: 'https://www.instagram.com/natuice_santaterezinha?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw=='
   };
 
   // Aplica os links configurados em todos os botões correspondentes
